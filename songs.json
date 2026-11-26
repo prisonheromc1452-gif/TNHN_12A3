@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "file": "videos/song_01.mp4",
+    "title": "Bài hát #01 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 2,
+    "file": "videos/song_02.mp4",
+    "title": "Bài hát #02 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 3,
+    "file": "videos/song_03.mp4",
+    "title": "Bài hát #03 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 4,
+    "file": "videos/song_04.mp4",
+    "title": "Bài hát #04 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 5,
+    "file": "videos/song_05.mp4",
+    "title": "Bài hát #05 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 6,
+    "file": "videos/song_06.mp4",
+    "title": "Bài hát #06 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 7,
+    "file": "videos/song_07.mp4",
+    "title": "Bài hát #07 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 8,
+    "file": "videos/song_08.mp4",
+    "title": "Bài hát #08 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 9,
+    "file": "videos/song_09.mp4",
+    "title": "Bài hát #09 (Chưa cập nhật tên – Nhấn 'Sửa tên bài hát' hoặc chỉnh songs.json)",
+    "artist": ""
+  },
+  {
+    "id": 10,
+    "file": "videos/song_10.mp4",
+    "title": "Anh Vẫn Ở Đây",
+    "artist": "Quang Đăng Trần, ViAM"
+  },
+  {
+    "id": 11,
+    "file": "videos/song_11.mp4",
+    "title": "Vệ Tinh",
+    "artist": "HIEUTHUHAI ft. Hoàng Tôn"
+  },
+  {
+    "id": 12,
+    "file": "videos/song_12.mp4",
+    "title": "Mùa Hạ Không Còn Ánh Sáng",
+    "artist": "Khiem"
+  },
+  {
+    "id": 13,
+    "file": "videos/song_13.mp4",
+    "title": "Exit Sign",
+    "artist": "HIEUTHUHAI ft. marzuz"
+  },
+  {
+    "id": 14,
+    "file": "videos/song_14.mp4",
+    "title": "Thiên Mệnh",
+    "artist": ""
+  }
+]
